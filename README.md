@@ -1,0 +1,1 @@
+# mandastore.v1.2
